@@ -1,4 +1,13 @@
 {
+  "name": "india-annotate-prototype",
+  "version": "1.0.0",
+  "description": "IndiaAnnotate Data Annotation Prototype",
+  "main": "run.js",
+  "scripts": {
+    "install:all": "npm install && npm install --prefix frontend",
+    "build": "npm run build --prefix frontend",
+    "start": "node run.js"
+  },
   "dependencies": {
     "wavesurfer.js": "^7.11.1"
   }
